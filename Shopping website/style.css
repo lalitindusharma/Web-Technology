@@ -7,7 +7,7 @@
 }
 #navbar{
     background-color: white;
-    margin-left:170px;
+    margin-left:220px;
     height: 120px;
     display: flex;
     flex-direction: row;
@@ -17,6 +17,23 @@ body{
     background-color: #F6F8FB;
     margin: 0px;
 }
+#cartbutton{
+    text-decoration: none;
+    background-color: #0B6E69;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 40%;
+    align-self: center;
+    margin-top: 30px;
+    padding: 15px ;
+    padding-right: 25px;
+    padding-left: 25px;
+
+}
+#cartbutton:hover{
+    background-color: #033835;
+}
 .pages{
     margin-top: 50px;
     text-decoration: none;
@@ -25,7 +42,116 @@ body{
     font-weight: 600;
 }
 
+/* ### INDEX CSS ### */
+
+#texttopportiontext{
+    width: 500px;
+    height: 500px;
+    text-align: left;
+    align-content: center;
+    padding: 50px;
+}
+#indextopportionheading1{
+    font-size: 55px;
+}
+#indextopportionheading1text{
+font-size:20px;
+}
+#indextopportionbutton{
+    text-decoration: none;
+    background-color: #0B6E69;
+    color: white;
+    font-size: 20px;
+    padding: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 250%;
+    margin: 40px;
+}
+#indextopportionbutton:hover{
+    background-color: #033835;
+}
+#indextopportion{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+#index1{
+    height: 450px;
+    align-self: center;
+    border-radius: 20%;
+}
+#indexmiddleportion{
+    background-color: white;
+    margin: 0;
+}
+#indexmiddleportionheading{
+    font-size: 37px;
+    padding-top: 50px;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-bottom: 8px;
+    margin: 0px;
+
+}
+#indexmiddleportiontext{
+    text-align: right;
+    font-size: 22px;
+    font-weight: lighter;
+    padding: 18px;
+    padding-left: 80px;
+    padding-right: 80px;
+    color: rgb(67, 65, 65);
+    margin: 0;
+}
+#indexboxes{
+    background-color: white;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#indexbox1{
+    background-color: aqua;
+    width: 250px;
+    border: 1px;
+    border-color: black;
+    border-style: solid;
+}
+#indexbox2{
+    background-color: aqua;
+     width: 250px;
+}
+#indexbox3{
+    background-color: aqua;
+     width: 250px;
+}
+#indexbox4{
+    background-color: aqua;
+     width: 250px;
+}
+#indexboxpic1{
+    height: 300px;
+    width: auto;
+    border-radius: 10%;
+}
+#indexboxpic2{
+      height: 300px;
+    width: auto;
+    border-radius: 10%;
+}
+#indexboxpic3{
+      height: 300px;
+    width: auto;
+    border-radius: 10%;
+}
+#indexboxpic4{
+      height: 300px;
+    width: auto;
+    border-radius: 10%;
+}
 /* ### ABOUT US CSS ### */
+
 #aboutusbox1{
     height:300px;
     width: 500px;
@@ -35,6 +161,9 @@ body{
     font-size: 15px;
     padding: 20px;
 }
+#aboutus234{
+    font-size: 45px;
+}
 #aboutussubheading1{
     margin:10px;
     padding: 10px;
@@ -43,6 +172,7 @@ body{
     text-align: left;
     margin-bottom: 0px ;
     padding-bottom: 0px;
+    font-weight: 500;
 }
 #aboutussubheading2{
     margin:10px;
@@ -52,6 +182,7 @@ body{
     text-align: left;
     margin-top: 0px ;
     padding-top: 0px;
+    font-weight :lighter;
 }
 #startshoppingbutton{
     text-decoration: none;
@@ -76,7 +207,7 @@ body{
 }
 #ourstoryheading{
     color: #0B6E69;
-    font-size:32px;
+    font-size:50px;
     font-weight: 800;
 
 }
