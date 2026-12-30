@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us | ShopEase</title>
+<meta name="description" content="Learn about ShopEase, our mission, our vision and why customers choose us.">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<!-- Header: logo, navigation, theme toggle, wishlist and cart -->
+<header class="site-header">
+  <div class="bar">
+    <a href="index.html" class="logo">ShopEase</a>
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="about.html" class="active" aria-current="page">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark mode">🌙</button>
+      <a class="icon-btn" href="products.html?category=Wishlist" aria-label="View wishlist">♥ <span id="wishCount">0</span></a>
+      <button class="cart-btn" id="cartBtn" type="button" aria-label="Open cart"><span class="label">Cart</span><span class="badge" id="cartCount">0</span></button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="about-hero">
+  <div>
+    <h1>About ShopEase</h1>
+    <p>Welcome to ShopEase, your one-stop destination for simple, stress-free online shopping. We started with a straightforward idea: buying what you need should be easy, affordable, and enjoyable.</p>
+    <p>Our easy-to-use platform helps you find what you are looking for in just a few clicks, whether you are browsing on your phone or your laptop.</p>
+    <a href="products.html" class="btn">Start Shopping</a>
+  </div>
+  <div class="illus">
+    <svg viewBox="0 0 240 220" role="img" aria-label="Illustration of a shopping bag">
+      <path d="M80 80 V60 a40 40 0 0 1 80 0 V80" fill="none" stroke="#0B6E69" stroke-width="10" stroke-linecap="round"/>
+      <path d="M40 80 H200 L212 200 a10 10 0 0 1 -10 11 H38 a10 10 0 0 1 -10 -11 Z" fill="#0B6E69"/>
+      <circle cx="90" cy="112" r="7" fill="#DCEBE9"/>
+      <circle cx="150" cy="112" r="7" fill="#DCEBE9"/>
+      <path d="M92 150 q28 28 56 0" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Mission and vision -->
+<section class="section alt">
+  <div class="container">
+    <div class="mv">
+      <div class="mv-card mission">
+        <h3>Our Mission</h3>
+        <p>To make online shopping simple, affordable, and enjoyable by offering quality products, secure payments, and friendly support that customers can count on.</p>
+      </div>
+      <div class="mv-card vision">
+        <h3>Our Vision</h3>
+        <p>To become a trusted everyday shopping destination where every customer can find what they need, quickly and with confidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- What we offer -->
+<section class="section">
+  <div class="container">
+    <div class="head">
+      <h2>What We Offer</h2>
+      <p>A wide range of products, carefully selected for quality and value</p>
+    </div>
+    <div class="offer">
+      <div class="offer-card"><div class="emoji" aria-hidden="true">🎧</div><h3>Electronics</h3><p>Headphones, smart watches, speakers and power banks for your daily life.</p></div>
+      <div class="offer-card"><div class="emoji" aria-hidden="true">👕</div><h3>Clothing</h3><p>Comfortable, stylish clothing and footwear for every season.</p></div>
+      <div class="offer-card"><div class="emoji" aria-hidden="true">🎒</div><h3>Accessories</h3><p>Backpacks, sunglasses, handbags and caps to complete your look.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why choose us -->
+<section class="section alt">
+  <div class="container">
+    <div class="head">
+      <h2>Why Choose ShopEase</h2>
+      <p>Great shopping is about trust, convenience and care</p>
+    </div>
+    <div class="why">
+      <div class="why-card">
+        <div class="why-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>Secure Payments</h3>
+        <p>Your payment details stay protected at every step.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg></div>
+        <h3>Fast Delivery</h3>
+        <p>Orders are packed and on their way quickly.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/></svg></div>
+        <h3>Friendly Support</h3>
+        <p>Our team is always ready to help you out.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2"/><path d="M20 4v5h-5M4 20v-5h5"/></svg></div>
+        <h3>Easy Returns</h3>
+        <p>Changed your mind? Returning is simple.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Thank you for choosing ShopEase</h2>
+  <p>Shopping made easy, every day.</p>
+  <a href="products.html" class="btn btn-light">Browse Products</a>
+</section>
+
+</main>
+
+<!-- Footer: copyright and social media links -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo">ShopEase</a>
+        <p>Simple, stress-free online shopping. Shop Smart. Shop Easy.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow us</h4>
+        <div class="social">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.x.com" target="_blank" rel="noopener">X</a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="copy">&copy; 2026 ShopEase. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Cart drawer (opened from the Cart button) -->
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Your Cart</h2>
+    <button class="icon-btn" id="closeCart" type="button" aria-label="Close cart">✕</button>
+  </div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <button class="btn" id="checkoutBtn" type="button">Checkout</button>
+    <button class="link-btn" id="clearCart" type="button">Clear cart</button>
+  </div>
+</aside>
+
+<!-- Product details popup -->
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-box">
+    <div class="modal-img" id="modalImage"></div>
+    <div class="modal-body">
+      <span class="tag" id="modalCategory"></span>
+      <h2 id="modalTitle"></h2>
+      <div class="price" id="modalPrice"></div>
+      <p id="modalDesc"></p>
+      <div class="modal-actions">
+        <button class="btn-sm" id="modalAdd" type="button">Add to Cart</button>
+        <button class="btn-outline" id="modalClose" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="backToTop" type="button" aria-label="Back to top" hidden>↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
