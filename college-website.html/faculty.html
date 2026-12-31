@@ -3,312 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Faculty - GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College)</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
 
-    <h1>Administrative Staff Directory</h1>
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="images/logo.png" alt="College logo">
+                <div>
+                    <h1>GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU </h1>
+                    <p>(Autonomous College)</p>
+                </div>
+            </div>
+            <button type="button" id="themeBtn" class="theme-btn">Dark Mode</button>
+        </div>
+        <nav>
+            <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
+            <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faculty.html" class="active">Faculty</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="admission.html">Admission</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+        </nav>
+    </header>
 
-    <!-- Personal Section -->
-    <div class="section">
-        <div class="section-title">Personal Section (Principal's Office)</div>
+    <main>
+        <h2 class="page-title">Our Faculty</h2>
+        <div class="grid-4">
+            <div class="card faculty-card">
+                <img src="images/faculty1.jpg" alt="Dr. Rajesh Kumar">
+                <h3>Dr. Simmi Dutta</h3>
+                <p>HOD<br>Department of Computer Science<br>simmidutta@gmail.com.com</p>
+            </div>
+            <div class="card faculty-card">
+                <img src="images/faculty1.jpg" alt="Prof. Sunita Verma">
+                <h3>Er Yawar Azad </h3>
+                <p>Associate Professor <br>Department of <br>sunita.verma@example.com</p>
+            </div>
+            <div class="card faculty-card">
+                <img src="images/faculty1.jpg" alt="Dr. Amit Sharma">
+                <h3>Dr. Amit Sharma</h3>
+                <p>Associate Professor<br>Department of Electronics<br>amit.sharma@example.com</p>
+            </div>
+            <div class="card faculty-card">
+                <img src="images/faculty1.jpg" alt="Prof. Neha Kapoor">
+                <h3>Prof. Neha Kapoor</h3>
+                <p>Assistant Professor<br>Department of Computer Science<br>neha.kapoor@example.com</p>
+            </div>
+            <div class="card faculty-card">
+                <img src="images/faculty1.jpg" alt="Dr. Vikram Singh">
+                <h3>Dr. Vikram Singh</h3>
+                <p>Professor<br>Department of Mechanical<br>vikram.singh@example.com</p>
+            </div>
+            <div class="card faculty-card">
+                <img src="images/faculty1.jpg" alt="Prof. Anjali Mehta">
+                <h3>Prof. Anjali Mehta</h3>
+                <p>Assistant Professor<br>Department of Civil<br>anjali.mehta@example.com</p>
+            </div>
+        </div>
+    </main>
 
-        <table>
-            <thead>
-                <tr>
-                    <th>S. No.</th>
-                    <th>Name</th>
-                    <th>Designation</th>
-                </tr>
-            </thead>
+    <footer>
+        <p>&copy; 2026 GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College). All rights reserved.</p>
+        <p>College Road, Jammu, J&amp;K - 180001 | Phone: 0191-0000000 | Email: info@greenfield.edu</p>
+        <p><a href="admin_admissions.php">Admin Login</a></p>
+    </footer>
 
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>Prof. (Dr.) Sameru Sharma</td>
-                    <td>Principal</td>
-                </tr>
-                <tr>
-                    <td>2</td>
-                    <td>Mr. Soma Kumar</td>
-                    <td>Sr. Pvt. Secretary to Principal</td>
-                </tr>
-                <tr>
-                    <td>3</td>
-                    <td>Mr. Dinesh Magotra</td>
-                    <td>Jr. Stenographer</td>
-                </tr>
-                <tr>
-                    <td>4</td>
-                    <td>Er. Surjeet Singh Ranyal</td>
-                    <td>SLT</td>
-                </tr>
-                <tr>
-                    <td>5</td>
-                    <td>Mr. Jatinder Antal</td>
-                    <td>Maintenance Assistant</td>
-                </tr>
-                <tr>
-                    <td>6</td>
-                    <td>Mr. Janak Raj</td>
-                    <td>Orderly</td>
-                </tr>
-                <tr>
-                    <td>7</td>
-                    <td>Mr. Sardari Lal</td>
-                    <td>Orderly</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <!-- Examination Section -->
-    <div class="section">
-        <div class="section-title">Examination Section</div>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>S. No.</th>
-                    <th>Name</th>
-                    <th>Designation</th>
-                </tr>
-            </thead>
-
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>Dr. Simmi Dutta, Professor</td>
-                    <td>Controller of Examination</td>
-                </tr>
-                <tr>
-                    <td>2</td>
-                    <td>Prof. (Dr). Jyoti Mahajan</td>
-                    <td>Addl. CoE</td>
-                </tr>
-                <tr>
-                    <td>3</td>
-                    <td>Er. Sat Dev</td>
-                    <td>Dy. CoE</td>
-                </tr>
-                <tr>
-                    <td>4</td>
-                    <td>Er. Yawar Azad</td>
-                    <td>Coordinator IT Cell</td>
-                </tr>
-                <tr>
-                    <td>5</td>
-                    <td>Ms. Gulshan Devi</td>
-                    <td>Senior Assistant</td>
-                </tr>
-                <tr>
-                    <td>6</td>
-                    <td>Mr. Sanjeev Kumar</td>
-                    <td>Junior Assistant</td>
-                </tr>
-                <tr>
-                    <td>7</td>
-                    <td>Mr. Rakesh Kumar</td>
-                    <td>Orderly</td>
-                </tr>
-                <tr>
-                    <td>8</td>
-                    <td>Mrs. Sonika Dutta</td>
-                    <td>MTS</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <!-- Registrar Section -->
-    <div class="section">
-        <div class="section-title">Registrar Section</div>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>S. No.</th>
-                    <th>Name</th>
-                    <th>Designation</th>
-                </tr>
-            </thead>
-
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>Ms. Sukriti Sharma (JKAS)</td>
-                    <td>Registrar</td>
-                </tr>
-                <tr>
-                    <td>2</td>
-                    <td>Ms. Raj Rani</td>
-                    <td>Senior Stenographer</td>
-                </tr>
-                <tr>
-                    <td>3</td>
-                    <td>Mr. Rajinder Kumar Bhan</td>
-                    <td>Section Officer</td>
-                </tr>
-                <tr>
-                    <td>4</td>
-                    <td>Mr. Paramjit Singh</td>
-                    <td>Head Assistant</td>
-                </tr>
-                <tr>
-                    <td>5</td>
-                    <td>Mr. Jagmohan</td>
-                    <td>Workshop/Lab. Assistant</td>
-                </tr>
-                <tr>
-                    <td>6</td>
-                    <td>Mr. Ajit Paul Singh</td>
-                    <td>Workshop/Lab. Assistant</td>
-                </tr>
-                <tr>
-                    <td>7</td>
-                    <td>Mr. Ram Krishan</td>
-                    <td>Junior Assistant</td>
-                </tr>
-                <tr>
-                    <td>8</td>
-                    <td>Mr. Pushkar Khajuria</td>
-                    <td>Junior Assistant</td>
-                </tr>
-                <tr>
-                    <td>9</td>
-                    <td>Mr. Kuldeep Singh</td>
-                    <td>Junior Assistant</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <!-- Accounts Section -->
-    <div class="section">
-        <div class="section-title">Accounts Section</div>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>S. No.</th>
-                    <th>Name</th>
-                    <th>Designation</th>
-                </tr>
-            </thead>
-
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>Mr. Shiv Paul Singh</td>
-                    <td>Accounts Officer</td>
-                </tr>
-                <tr>
-                    <td>2</td>
-                    <td>Ms. Sugandha Jamwal</td>
-                    <td>Assistant Accounts Officer</td>
-                </tr>
-                <tr>
-                    <td>3</td>
-                    <td>Mr. Sunil Kumar</td>
-                    <td>Senior Assistant/Cashier</td>
-                </tr>
-                <tr>
-                    <td>4</td>
-                    <td>Mr. Kanav Singh Manhas</td>
-                    <td>Accountant</td>
-                </tr>
-                <tr>
-                    <td>5</td>
-                    <td>Mr. Surinder Kumar</td>
-                    <td>Workshop Lab. Attendant</td>
-                </tr>
-                <tr>
-                    <td>6</td>
-                    <td>Mr. Anil Raina</td>
-                    <td>Orderly</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <!-- Library Section -->
-    <div class="section">
-        <div class="section-title">Library Section</div>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>S. No.</th>
-                    <th>Name</th>
-                    <th>Designation</th>
-                </tr>
-            </thead>
-
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>Mr. Ranjan Singh</td>
-                    <td>Librarian (Gazetted)</td>
-                </tr>
-                <tr>
-                    <td>2</td>
-                    <td>Ms. Rajni Kotwal</td>
-                    <td>Librarian (NG)</td>
-                </tr>
-                <tr>
-                    <td>3</td>
-                    <td>Ms. Pooja Bhat</td>
-                    <td>Library Assistant</td>
-                </tr>
-                <tr>
-                    <td>4</td>
-                    <td>Mr. Ashish Gupta</td>
-                    <td>Lab. Attendant</td>
-                </tr>
-                <tr>
-                    <td>5</td>
-                    <td>Ms. Shefali Sanyal</td>
-                    <td>Lab. Attendant</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-    <!-- Security Section -->
-    <div class="section">
-        <div class="section-title">Security Section</div>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>S. No.</th>
-                    <th>Name</th>
-                    <th>Designation</th>
-                </tr>
-            </thead>
-
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>Er. Sumeer Khajuria</td>
-                    <td>Convener (9419185449)</td>
-                </tr>
-                <tr>
-                    <td>2</td>
-                    <td>Er. Amit Pandoh</td>
-                    <td>I/C Security (7006724758)</td>
-                </tr>
-                <tr>
-                    <td>3</td>
-                    <td>Mr. Rattan Lal</td>
-                    <td>Orderly</td>
-                </tr>
-            </tbody>
-        </table>
-    </div>
-
-</div>
+    <script src="js/script.js"></script>
 </body>
 </html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="images/logo.png" alt="College logo">
+                <div>
+                    <h1>GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU </h1>
+                    <p>(Autonomous College)</p>
+                </div>
+            </div>
+            <button type="button" id="themeBtn" class="theme-btn">Dark Mode</button>
+        </div>
+        <nav>
+            <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
+            <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="student-portal.html">Dashboard</a></li>
+            <li><a href="profile.html" class="active">My Profile</a></li>
+            <li><a href="change-password.html">Change Password</a></li>
+            <li><button type="button" id="logoutBtn">Logout</button></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="page-title">My Profile</h2>
+
+        <div class="form-box" style="max-width:600px;">
+            <div id="profileView">
+                <table class="details-table">
+                    <tr><td>Name</td><td id="vName"></td></tr>
+                    <tr><td>Roll Number</td><td id="vRoll"></td></tr>
+                    <tr><td>Email</td><td id="vEmail"></td></tr>
+                    <tr><td>Mobile</td><td id="vMobile"></td></tr>
+                    <tr><td>Branch</td><td id="vBranch"></td></tr>
+                    <tr><td>Semester</td><td id="vSemester"></td></tr>
+                </table>
+                <div class="form-buttons">
+                    <button type="button" id="editBtn" class="btn">Edit Profile</button>
+                </div>
+            </div>
+
+            <form id="editForm" class="hidden" novalidate>
+                <label for="editName">Full Name</label>
+                <input type="text" id="editName" maxlength="40">
+                <span class="error" id="editNameError"></span>
+
+                <label for="editEmail">Email Address</label>
+                <input type="text" id="editEmail">
+                <span class="error" id="editEmailError"></span>
+
+                <label for="editMobile">Mobile Number</label>
+                <input type="text" id="editMobile" maxlength="10">
+                <span class="error" id="editMobileError"></span>
+
+                <p style="font-size:13px;">Roll number, branch and semester cannot be changed here.</p>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn">Save Changes</button>
+                    <button type="button" id="cancelBtn" class="btn btn-gray">Cancel</button>
+                </div>
+            </form>
+
+            <div id="profileMessage" class="message"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College). All rights reserved.</p>
+        <p>College Road, Jammu, J&amp;K - 180001 | Phone: 0191-0000000 | Email: info@greenfield.edu</p>
+        <p><a href="admin_admissions.php">Admin Login</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

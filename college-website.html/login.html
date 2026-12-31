@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="images/logo.png" alt="College logo">
+                <div>
+                    <h1>GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU </h1>
+                    <p>(Autonomous College)</p>
+                </div>
+            </div>
+            <button type="button" id="themeBtn" class="theme-btn">Dark Mode</button>
+        </div>
+        <nav>
+            <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
+            <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="admission.html">Admission</a></li>
+            <li><a href="login.html" class="active">Login</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="page-title">Student Login</h2>
+
+        <div class="form-box">
+            <label for="username">Roll Number or Email</label>
+            <input type="text" id="username" placeholder="Enter roll number or email">
+
+            <label for="password">Password</label>
+            <div class="password-row">
+                <input type="password" id="password" placeholder="Enter password">
+                <button type="button" class="show-btn" data-target="password">Show</button>
+            </div>
+
+            <div class="check-row" style="margin-top:12px;">
+                <input type="checkbox" id="rememberMe">
+                <label for="rememberMe" style="display:inline; font-weight:normal;">Remember me</label>
+            </div>
+
+            <div class="form-buttons">
+                <button type="button" id="loginBtn" class="btn">Login</button>
+            </div>
+
+            <div id="loginMessage" class="message"></div>
+
+            <p class="small-links">
+                <a href="forgot-password.html">Forgot password?</a><br>
+                New student? <a href="register.html">Register here</a>
+            </p>
+        </div>
+
+        <div class="card" style="max-width:520px; margin:20px auto 0;">
+            <h3>Demo Accounts</h3>
+            <p>Roll No: CS101 &nbsp; Password: cs101pass<br>
+               Roll No: CS102 &nbsp; Password: cs102pass<br>
+               Roll No: IT103 &nbsp; Password: it103pass</p>
+            <p style="font-size:13px;">These are only sample accounts for classroom demonstration.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College). All rights reserved.</p>
+        <p>College Road, Jammu, J&amp;K - 180001 | Phone: 0191-0000000 | Email: info@greenfield.edu</p>
+        <p><a href="admin_admissions.php">Admin Login</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

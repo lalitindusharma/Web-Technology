@@ -3,16 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Gallery - GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College)</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
-    <div class="gallery">
-    <img class="photos" src="gcet1.jpg" alt="">
-    <img class="photos" src="gcet2.jpg" alt="">
-     <img class="photos"  src="gcet3.jpg" alt="">
-     <img class="photos" src="gcet4.jpg" alt="">
-     </div>
+
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="images/logo.png" alt="College logo">
+                <div>
+                    <h1>GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU </h1>
+                    <p>(Autonomous College)</p>
+                </div>
+            </div>
+            <button type="button" id="themeBtn" class="theme-btn">Dark Mode</button>
+        </div>
+        <nav>
+            <button type="button" id="menuBtn" class="menu-btn">&#9776; Menu</button>
+            <ul id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="admission.html">Admission</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="page-title">Photo Gallery</h2>
+        <p style="text-align:center;">Click on any photo to see it bigger.</p>
+        <div class="gallery">
+            <img src="images/gallery1.jpg" alt="Main building">
+            <img src="images/gallery2.jpg" alt="Computer lab">
+            <img src="images/gallery3.jpg" alt="Library">
+            <img src="images/gallery4.jpg" alt="Sports ground">
+            <img src="images/gallery5.jpg" alt="Annual function">
+            <img src="images/gallery6.jpg" alt="Canteen">
+        </div>
+    </main>
+
+    <div id="lightbox">
+        <span id="closeLightbox">&times;</span>
+        <img id="bigImage" src="" alt="">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College). All rights reserved.</p>
+        <p>College Road, Jammu, J&amp;K - 180001 | Phone: 0191-0000000 | Email: info@greenfield.edu</p>
+        <p><a href="admin_admissions.php">Admin Login</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
